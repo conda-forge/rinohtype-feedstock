@@ -1,13 +1,13 @@
 {% set name = "rinohtype" %}
-{% set version = "0.5.6" %}
+{% set version = "0.5.7" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/rinohtype-{{ version }}.tar.gz
-  sha256: e9392bd4e9117f5bef1285b81d6420183df5393aed289b176f7a81b6c9646d15
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/rinohtype-{{ version }}.tar.gz
+  sha256: 553f35198301244cbe6fcbfc3d7ccd60aa7a9c9a07eaaa60c698b77f03ed3e9d
 
 build:
   entry_points:
